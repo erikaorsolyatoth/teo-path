@@ -1,7 +1,6 @@
 {
   "logoText": "TeoPath – Alături de tine în fiecare etapă a vieții.",
   "navBar": {
-    "calendlyLink": "https://calendly.com/era-teopath/15-min-ro",
     "language": {
       "language": "Limbă",
       "english": "Engleză",
@@ -10,20 +9,16 @@
     }
   },
 
-  "calendly": {
-    "book": "Programează o întâlnire"
-  },
+  "whatsapp": "Scrie-mi pe WhatsApp",
 
   "carousel": {
     "slide1": {
-      "caption": "Consultație preliminară",
-      "text": "Primele 15 minute sunt gratuite.",
-      "buttonText": "Fac o programare."
+      "caption": "Cum te pot ajuta?",
+      "text": "Îmi poți scrie cu încredere."
     },
     "slide2": {
       "caption": "TeoPath",
-      "text": "Alături de tine în fiecare etapă a vieții.",
-      "buttonText": "Programează o întâlnire"
+      "text": "Alături de tine în fiecare etapă a vieții."
     }
   },
 

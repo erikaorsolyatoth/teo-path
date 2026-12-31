@@ -4,7 +4,7 @@ import { useRoute } from 'vue-router';
 import { useI18n } from 'vue-i18n';
 import TeoPathNavBar from "@/components/TeoPathNavBar.vue";
 import ScrollToTopArrow from "@/components/ScrollToTopArrow.vue";
-import WhatsAppIcon from "@/components/WhatsAppIcon.vue";
+import WhatsAppLink from "@/components/WhatsAppLink.vue";
 import ServicesCarousel from "@/components/ServicesCarousel.vue";
 import AboutMeView from "@/views/about/AboutMeView.vue";
 import StudiesView from "@/views/about/StudiesView.vue";
@@ -48,7 +48,7 @@ export default defineComponent({
     TeoPathNavBar,
     ServicesCarousel,
     ScrollToTopArrow,
-    WhatsAppIcon,
+    WhatsAppLink,
     AboutMeView,
     StudiesView,
     ExpertisesView,
@@ -93,10 +93,10 @@ export default defineComponent({
 
     <ScrollToTopArrow/>
 
-    <WhatsAppIcon phone-number="447947572606"/>
   </div>
 
   <router-view v-else />
+  <WhatsAppLink floating />
 </template>
 
 <style>

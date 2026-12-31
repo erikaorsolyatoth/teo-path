@@ -2,11 +2,11 @@
 import {computed, defineComponent, onBeforeMount, ref, watch} from "vue";
 import TeoPathNavBar from "@/components/TeoPathNavBar.vue";
 import {useI18n} from "vue-i18n";
-import CalendlyPopup from "@/components/CalendlyPopup.vue";
+import WhatsAppLink from "@/components/WhatsAppLink.vue";
 
 export default defineComponent({
   name: "ServicesCarousel",
-  components: {CalendlyPopup, TeoPathNavBar},
+  components: {WhatsAppLink, TeoPathNavBar},
   setup() {
     const { t, locale } = useI18n();
     const activeSlide = ref(0);
@@ -16,7 +16,6 @@ export default defineComponent({
       slideImg: string;
       caption: string;
       text: string;
-      buttonText: string;
     }>>([]);
 
     const getSlides = () => [
@@ -25,7 +24,6 @@ export default defineComponent({
         slideImg: require("@/assets/logo-image-background.jpg"),
         caption: t("carousel.slide1.caption"),
         text: t("carousel.slide1.text"),
-        buttonText: t("carousel.slide1.buttonText"),
       },
       {
         backgroundImg: require("@/assets/header-picture-background.png"),
@@ -33,7 +31,6 @@ export default defineComponent({
         // slideImg: require("@/assets/profile-transparent.png"),
         caption: t("carousel.slide2.caption"),
         text: t("carousel.slide2.text"),
-        buttonText: t("carousel.slide2.buttonText"),
       }
     ];
 
@@ -84,7 +81,7 @@ export default defineComponent({
             <div>
               <h3>{{ slide.caption }}</h3>
               <p>{{ slide.text }}</p>
-              <CalendlyPopup />
+              <WhatsAppLink />
             </div>
           </div>
         </div>
@@ -95,8 +92,7 @@ export default defineComponent({
         <div class="slide-content-mobile">
           <h3>{{ slide.caption }}</h3>
           <p>{{ slide.text }}</p>
-          <CalendlyPopup />
-<!--          <button class="carousel-button" @click="openCalendlyPopup">{{ slide.buttonText }}</button>-->
+          <WhatsAppLink />
         </div>
       </div>
     </b-carousel-slide>
@@ -124,23 +120,6 @@ export default defineComponent({
 
 .carousel-caption.mobile {
   bottom: 20rem !important;
-}
-
-.carousel-button {
-  display: inline-block;
-  margin-top: 10px;
-  padding: 10px 20px;
-  font-size: 16px;
-  background-color: #FFD700;
-  color: #000;
-  border: none;
-  border-radius: 5px;
-  cursor: pointer;
-  transition: 0.3s;
-}
-
-.carousel-button:hover {
-  background-color: #DAA520;
 }
 
 .slide-image {
