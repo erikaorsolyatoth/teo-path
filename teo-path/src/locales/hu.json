@@ -1,7 +1,6 @@
 {
   "logoText": "TeoPath – Az élet minden szakaszában veled.",
   "navBar": {
-    "calendlyLink": "https://calendly.com/era-teopath/15-min-hu",
     "language": {
       "language": "Nyelv",
       "english": "Angol",
@@ -10,20 +9,16 @@
     }
   },
 
-  "calendly": {
-    "book": "Időpontfoglalás"
-  },
+  "whatsapp": "Írok WhatsAppon",
 
   "carousel": {
     "slide1": {
-      "caption": "Előzetes konzultáció",
-      "text": "Az első 15 perc ingyenes",
-      "buttonText": "Időpontot foglalok"
+      "caption": "Miben segíthetek?",
+      "text": "Kérdésével forduljon hozzám bizalommal."
     },
     "slide2": {
       "caption": "TeoPath",
-      "text": "Az élet minden szakaszában veled.",
-      "buttonText": "Időpontot foglalok"
+      "text": "Az élet minden szakaszában veled."
     }
   },
 

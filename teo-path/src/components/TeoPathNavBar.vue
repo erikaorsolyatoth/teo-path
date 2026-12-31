@@ -54,9 +54,7 @@
       </BNavbarNav>
 
       <BNavbarNav class="ms-auto">
-        <BNavItem>
-          <CalendlyPopup />
-        </BNavItem>
+        <li class="nav-item align-self-center my-1"><WhatsAppLink /></li>
 
         <BDropdown variant="primary" class="language-dropdown mx-2" menu-class="dropdown-transparent">
           <template #button-content>
@@ -76,10 +74,10 @@
 import {computed, defineComponent, onMounted, onUnmounted, ref} from 'vue'
 import { useI18n } from 'vue-i18n'
 import { useRouter } from "vue-router";
-import CalendlyPopup from "@/components/CalendlyPopup.vue";
+import WhatsAppLink from "@/components/WhatsAppLink.vue";
 
 export default defineComponent({
-  components: {CalendlyPopup},
+  components: {WhatsAppLink},
   props: {
     scrolledPastCarousel: {
       type: Boolean,

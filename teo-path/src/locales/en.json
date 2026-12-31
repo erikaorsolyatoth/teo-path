@@ -1,7 +1,6 @@
 {
   "logoText": "TeoPath – With you through every stage of life.",
   "navBar": {
-    "calendlyLink": "https://calendly.com/era-teopath/15-min-en",
     "language": {
       "language": "Language",
       "english": "English",
@@ -10,20 +9,16 @@
     }
   },
 
-  "calendly": {
-    "book": "Book an appointment"
-  },
+  "whatsapp": "Chat on WhatsApp",
 
   "carousel": {
     "slide1": {
-      "caption": "Preliminary consultation",
-      "text": "Free first 15 minutes",
-      "buttonText": "Book an appointment"
+      "caption": "How can I help?",
+      "text": "Feel free to send me a message."
     },
     "slide2": {
       "caption": "TeoPath",
-      "text": "With you through every stage of life.",
-      "buttonText": "Book an appointment"
+      "text": "With you through every stage of life."
     }
   },
 
