@@ -1,15 +1,22 @@
-import { createApp } from 'vue'
-import App from './App.vue'
-import router from './router'
-import i18n from "@/i18n";
-import "bootstrap/dist/css/bootstrap.min.css"
-import "bootstrap"
-import {BootstrapVue3} from "bootstrap-vue-3";
-import 'bootstrap/dist/css/bootstrap.css';
-import 'bootstrap-vue-3/dist/bootstrap-vue-3.css';
+import { createApp } from 'vue';
+import { bindMenu } from './menu';
+import { bindContactShortcut } from './contact';
+import App from './App.vue';
+import { content, makeI18n } from './i18n';
+import { resolvePage } from './router';
 
-createApp(App)
-    .use(router)
-    .use(i18n)
-    .use(BootstrapVue3)
-    .mount('#app')
+const { locale, redirect } = resolvePage(new URL(location.href));
+if (redirect && new URL(redirect).pathname !== location.pathname) {
+  location.replace(redirect);
+} else {
+  if (redirect) history.replaceState(null, '', redirect);
+  document.documentElement.lang = locale;
+  document.title = content[locale].seo.title;
+  createApp(App).use(makeI18n(locale)).mount('#app');
+  bindMenu();
+  bindContactShortcut();
+
+  if (location.hash) {
+    document.getElementById(location.hash.slice(1))?.scrollIntoView();
+  }
+}

@@ -1,0 +1,5 @@
+const express = require('express')
+const path = require('node:path')
+const app = express()
+app.use(express.static(path.resolve(__dirname, '../dist'), { extensions: ['html'] }))
+app.listen(8133, '127.0.0.1', () => console.log('http://127.0.0.1:8133/'))

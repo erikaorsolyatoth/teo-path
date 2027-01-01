@@ -1,151 +1,135 @@
 {
-  "logoText": "TeoPath – Alături de tine în fiecare etapă a vieții.",
-  "navBar": {
-    "language": {
-      "language": "Limbă",
-      "english": "Engleză",
-      "hungarian": "Maghiară",
-      "romanian": "Romanesc"
-    }
-  },
-
-  "whatsapp": "Scrie-mi pe WhatsApp",
-
-  "carousel": {
-    "slide1": {
-      "caption": "Cum te pot ajuta?",
-      "text": "Îmi poți scrie cu încredere."
+  "name": "Erika Toth",
+  "title": "Consiliere online individuală, de cuplu și de familie",
+  "intro": "Ajungeți mereu la aceeași ceartă? Vă este greu să vă adaptați la o schimbare în familie? Putem discuta individual, în cuplu sau împreună cu familia.",
+  "offer": "Lucrez din Londra, exclusiv online, cu copii, adolescenți și adulți, în română, maghiară și engleză.",
+  "whatsapp": "Scrieți-mi pe WhatsApp",
+  "contact": "Contact",
+  "aboutTitle": "Despre mine",
+  "about": [
+    "Am studiat psihologia și consilierea la Universitatea Babeș–Bolyai din Cluj-Napoca: am obținut diploma de licență în psihologie și diploma de master în consiliere și intervenție psihologică. Am urmat un program de formare în terapie sistemică de familie și de cuplu la Institutul Gamma. Activitatea mea profesională este susținută prin supervizare și discuții de caz.",
+    "Am lucrat cu copii, adolescenți și adulți în școli, centre rezidențiale pentru copii, servicii de sprijin pentru persoane cu autism, în familii și într-un centru pentru mame și bebeluși (Mother and Baby Home). În activitatea mea am întâlnit dificultăți asociate autismului, comportamentelor PICA (consumul repetat de substanțe nealimentare, precum hârtia sau pământul), schizofreniei, experiențelor traumatice, precum și probleme familiale și de cuplu.",
+    "Activitatea în acest centru și experiența mea anterioară în îngrijirea sugarilor mă ajută să înțeleg schimbările importante pe care le aduce venirea unui bebeluș. Sprijin părinții să se adapteze la noul rol, la schimbările din familie și la noile responsabilități și să își consolideze relația cu bebelușul.",
+    "Ofer ședințe în maghiară, română și engleză. Valorile mele creștine — compasiunea, speranța, iertarea și respectul pentru demnitatea fiecărei persoane — îmi influențează modul de lucru, dar nu sunt o condiție pentru consiliere. Primesc cu deschidere persoane și familii de orice religie și cultură."
+  ],
+  "services": "Cu ce vă pot ajuta?",
+  "topics": [
+    {
+      "title": "Consiliere de cuplu",
+      "body": [
+        "Certuri repetate, distanțare emoțională, pierderea încrederii, dificultăți de comunicare sau senzația că partenerii nu se mai înțeleg. Problemele de cuplu pot avea cauze diferite. Pentru unele cupluri, dificultățile legate de intimitate sau sexualitate pot avea un rol important; pentru altele, pot fi mai importante stresul, rănile mai vechi, tiparele familiale sau schimbările majore de viață.",
+        "Dacă v-ați gândit la separare sau divorț, dar doriți să încercați încă o dată să înțelegeți și să reparați relația, consilierea de cuplu vă poate ajuta să explorați conflictele și schimbările necesare. Procesul nu poate garanta că relația va continua, dar poate sprijini o înțelegere mai clară și o decizie luată cu mai multă responsabilitate."
+      ],
+      "preview": "Certuri repetate, distanțare emoțională sau pierderea încrederii."
     },
-    "slide2": {
-      "caption": "TeoPath",
-      "text": "Alături de tine în fiecare etapă a vieții."
+    {
+      "title": "Consiliere familială",
+      "body": [
+        "Pentru conflicte familiale, dificultăți în relația părinte–copil, probleme de comunicare și schimbări ale rolurilor în familie. Scopul este ca fiecare persoană implicată să fie ascultată și ca familia să caute împreună soluții mai potrivite."
+      ],
+      "preview": "Vă este greu să discutați despre regulile familiei sau despre împărțirea responsabilităților fără să vă certați?"
+    },
+    {
+      "title": "Venirea unui bebeluș și trecerea la rolul de părinte",
+      "body": [
+        "Venirea unui nou-născut poate fi o bucurie, dar aduce și schimbări solicitante. Lipsa somnului, nesiguranța, schimbarea rolurilor și transformările din relația de cuplu pot afecta întreaga familie. Pe baza experienței mele într-un centru pentru mame și bebeluși și în îngrijirea sugarilor, îi ajut pe părinți să se adapteze la schimbările din familie și să își consolideze relația cu bebelușul."
+      ],
+      "preview": "Adaptarea la noile roluri și legătura cu bebelușul."
+    },
+    {
+      "title": "Dificultăți emoționale după naștere",
+      "body": [
+        "Pot oferi sprijin persoanelor care se confruntă după naștere cu stări depresive, anxietate, stări de panică sau dificultăți emoționale legate de adaptarea la rolul de părinte. În cadrul întâlnirilor putem acorda atenție stării de bine a mamei, relației cu bebelușul, cuplului și adaptării întregii familii."
+      ],
+      "preview": "Stări depresive, anxietate și provocările emoționale ale rolului de părinte."
+    },
+    {
+      "title": "Tranziții de viață, traumă și perioade dificile",
+      "body": [
+        "Adolescența, dobândirea independenței, pierderea, un nou început, experiențele traumatice și alte perioade solicitante pot afecta atât persoana, cât și relațiile familiale. În consiliere putem explora împreună aceste efecte și resursele care vă pot ajuta să mergeți mai departe."
+      ],
+      "preview": "Adolescență, independență, pierdere sau un nou început."
+    },
+    {
+      "title": "Nevoi complexe în familie",
+      "body": [
+        "Pot oferi sprijin familiilor care au un membru cu autism, comportamente PICA (consumul repetat de substanțe nealimentare, precum hârtia sau pământul), schizofrenie sau alte dificultăți psihice ori de dezvoltare complexe. Procesul se poate concentra asupra relațiilor familiale, comunicării și gestionării provocărilor de zi cu zi."
+      ],
+      "preview": "Relații și provocări zilnice în îngrijirea unui membru al familiei."
     }
+  ],
+  "members": "Afilieri profesionale",
+  "bps": [
+    "British Psychological Society (BPS) — Graduate Member, 2024",
+    "Faculty for Children, Young People, and their Families (CYPF) — Associate Member",
+    "Psychology of Education Section — Full Member",
+    "Division of Educational and Child Psychology (DECP) — General Member"
+  ],
+  "college": "Membră a Colegiului Psihologilor din România (COPSI)",
+  "fields": [
+    "Psihologie educațională",
+    "Psihologie clinică",
+    "Consiliere psihologică",
+    "Psihoterapie – în curs"
+  ],
+  "work": "Cum lucrez?",
+  "methods": [
+    "Lucrez dintr-o perspectivă sistemică. Asta înseamnă că privim dificultățile personale și în contextul relațiilor și al situației de viață. De exemplu, explorăm cum se influențează reciproc reacțiile membrilor familiei, de ce se repetă aceeași ceartă și ce ar putea face fiecare diferit.",
+    "În funcție de situație, folosesc elemente din abordarea sistemică, terapia focalizată pe emoții, abordarea narativă și cea cognitiv-comportamentală, perspectiva PACE/DDP, psihoeducație, exerciții de mindfulness și exerciții de autocunoaștere. În consilierea de cuplu pot fi discutate și temele legate de intimitate și sexualitate, atunci când afectează relația.",
+    "Nu ofer soluții universale. Îmi propun să înțeleg perspectiva fiecărei persoane și să găsesc împreună cu aceasta pași care pot fi aplicați în viața de zi cu zi."
+  ],
+  "why": "De ce să lucrați cu mine?",
+  "reasons": [
+    "Am experiență în contexte diverse: am lucrat cu copii, adolescenți, adulți și familii.",
+    "Privesc familia ca întreg: acord atenție atât dificultăților individuale, cât și relațiilor și tiparelor care se repetă.",
+    "Folosesc mai multe abordări: adaptez procesul la nevoile persoanei, cuplului sau familiei.",
+    "Am experiență cu sugari și părinți: înțeleg schimbările familiale care pot apărea după venirea unui bebeluș.",
+    "Pun accent pe un cadru sigur și empatic: lucrăm fără judecată și fără învinovățire.",
+    "Pot oferi ședințe în trei limbi: maghiară, română și engleză."
+  ],
+  "start": "Putem începe cu o conversație",
+  "closing": "Lucrez cu persoane din România, Ungaria și Regatul Unit. Pentru început, este suficient un mesaj simplu: „Aș dori să stabilim o discuție în limba română.” Nu este nevoie să trimiteți detalii personale.",
+  "menu": "Meniu",
+  "language": "Limbă",
+  "room": "Discuție în cabinetul de consiliere",
+  "contactNav": "Contact",
+  "faq": {
+    "nav": "Întrebări",
+    "title": "Întrebări frecvente",
+    "intro": "Înainte de prima ședință, vă ofer o discuție gratuită de 15 minute pentru a ne cunoaște.",
+    "items": [
+      {
+        "question": "Cum putem începe?",
+        "answer": "Scrieți-mi pe WhatsApp sau prin e-mail pentru a stabili când putem avea discuția gratuită."
+      },
+      {
+        "question": "Cât durează o ședință?",
+        "answer": "O ședință durează 50 de minute. Discuția de 15 minute are loc separat, înainte de prima ședință."
+      },
+      {
+        "question": "Cum se desfășoară întâlnirile online?",
+        "answer": "În prezent lucrez exclusiv online. Cel mai simplu este să ne conectăm pe WhatsApp, dar putem folosi și Zoom, Messenger sau Google Meet, dacă preferați."
+      },
+      {
+        "question": "Cât costă o ședință?",
+        "answer": "Tarifele diferă în funcție de țară. Ședințele de cuplu și cele de familie au același tarif. Scrieți-mi pe WhatsApp pentru a afla tariful aplicabil în cazul dumneavoastră."
+      },
+      {
+        "question": "Din ce țări pot participa și în ce limbi?",
+        "answer": "Lucrez cu persoane din Regatul Unit, Ungaria și România. Putem discuta în română, maghiară sau engleză."
+      },
+      {
+        "question": "Pot participa și minorii?",
+        "answer": "Da, minorii pot participa cu acordul părinților."
+      }
+    ]
   },
-
-  "aboutMeShortly": "Pe scurt despre mine",
-  "sectionAboutMe": {
-    "aboutMe": "Despre mine",
-    "slogen": "Ca psiholog specializat în consiliere, sunt dedicată să ajut oamenii să găsească echilibrul și armonia în toate etapele vieții lor. Am absolvit studiile universitare și de masterat la Universitatea Babeș-Bolyai din Cluj-Napoca, specializându-mă în consiliere și intervenție psihologică. În prezent, sunt studentă la Institutul Gamma din Iași, unde urmez un curs de formare ca terapeut familial sistemic.",
-    "aboutMeText": "De șapte ani locuiesc în Londra, unde lucrez cu adolescenți în educație și ofer consiliere pentru sugari în cadrul unei afaceri private. Scopul meu este să sprijin familiile, copiii și indivizii în depășirea dificultăților emoționale, construirea unor relații armonioase și adoptarea unui stil de viață sănătos. Ca mamă creștină, cred în importanța echilibrului fizic, mental și emoțional, care conduce la o viață fericită și împlinită.\n"
+  "seo": {
+    "title": "Consiliere online de cuplu și de familie | Erika Toth – TeoPath",
+    "description": "Consiliere online individuală, de cuplu și de familie în română, maghiară sau engleză. Scrieți-mi pe WhatsApp pentru o discuție gratuită de 15 minute.",
+    "heading": "Consiliere online",
+    "subtitle": "Pentru persoane, cupluri și familii"
   },
-
-  "sectionStudies": {
-    "studies": "Studiile mele",
-    "studiesText": "Pasiunea mea pentru înțelegerea comportamentului uman și sprijinirea indivizilor m-a determinat să urmez studii aprofundate în psihologie, specializându-mă în consiliere și intervenții psihologice.",
-    "bachelorsDegree":  "Licență",
-    "university":  "Universitatea Babeș-Bolyai, Cluj-Napoca, România",
-    "mainSubjects": "În cadrul acestui:",
-    "bachelorsMainSubjects":  "Psihologie generală, psihologie educațională, psihoterapie, psihologia sănătății.",
-    "mastersDegree":  "Master",
-    "mastersDegreeText":  "Consiliere și Intervenție Psihologică, Universitatea Babeș-Bolyai, Cluj-Napoca",
-    "mastersMainSubjects":  "În cadrul acestui:",
-    "additionalTrainings":  "Cursuri suplimentare:",
-    "addTrain1":  "Curs de mindfulness acreditat (România)",
-    "addTrain2":  "Curs avansat de terapie cognitiv-comportamentală (Marea Britanie)",
-    "currentStudies":  "Studii în curs de desfășurare",
-    "currStudText":  "Sunt în prezent studentă la Institutul Gamma din Iași, unde studiez terapia familială sistemică pentru a-mi aprofunda cunoștințele în sprijinirea familiilor și relațiilor."
-  },
-
-  "sectionExpertises": {
-    "expertises": "Expertiză Profesională",
-    "professionalExpertise": "Expertiză Profesională",
-    "profExp1": "Pasiunea mea pentru înțelegerea comportamentului uman și sprijinirea indivizilor m-a determinat să urmez studii aprofundate în psihologie, concentrându-mă pe consiliere și intervenții.",
-    "profExp2": "Expertiza mea profesională îmbină psihologia și îngrijirea, având o abordare holistică asupra sănătății mentale și fizice. Sunt specializat(ă) în:",
-    "profExp21": "Terapie și consiliere familială: Sprijinirea familiilor în rezolvarea conflictelor, reglarea emoțională și consolidarea comunicării.",
-    "profExp22": "Terapie cognitiv-comportamentală (TCC): Ajutarea indivizilor să-și remodeleze tiparele de gândire negativă pentru a obține dezvoltare personală și echilibru emoțional."
-  },
-
-  "sectionAffiliations": {
-    "affiliations": "Afiliere profesională",
-    "professionalAffiliations": "Afiliere profesională",
-    "profAff1": "British Psychological Society (BPS) – Membru Graduate (2024)",
-    "profAff2": "Faculty for Children, Young People, and their Families (CYPF) – Membru asociat",
-    "profAff3": "Psychology of Education Section – Membru cu drepturi depline",
-    "profAff4": "Division of Educational and Child Psychology (DECP) – Membru general"
-  },
-
-  "sectionServices": {
-    "services": "Servicile mele",
-    "servicesTitle": "Serviciile mele – Consiliere psihologică și familială",
-    "servicesDescription": "În calitate de psiholog și consilier familial, ofer sprijin cuprinzător pentru gestionarea provocărilor din diferite etape ale vieții și situații. Ofer serviciile mele în următoarele domenii, în ordine cronologică:",
-    "service1Title": "Consiliere pentru relații și planificare familială",
-    "service1Description1": "Gestionarea problemelor timpurii în relații: Asistență pentru îmbunătățirea comunicării, rezolvarea conflictelor și consolidarea conexiunilor emoționale.",
-    "service1Description2": "Planificare familială: Pregătire pentru întemeierea unei familii, luând în considerare atât aspectele emoționale, cât și cele practice.",
-    "service2Title": "Sosirea unui nou membru al familiei",
-    "service2Description1": "Așteptarea unui nou membru al familiei: Gestionarea provocărilor emoționale, sociale și practice ale sarcinii.",
-    "service2Description2": "Dezvoltarea fetală: Oferirea de informații și sprijin emoțional pentru părinți în perioada dezvoltării fetale.",
-    "service2Description3": "Pregătirea pentru a deveni părinte: Pregătire pentru rolul de părinte, dezvoltarea autocunoașterii și revizuirea responsabilităților parentale.",
-    "service3Title": "Perioada postpartum",
-    "service3Description1": "Tratarea depresiei postpartum: Sprijin emoțional și soluții terapeutice pentru ameliorarea fluctuațiilor de dispoziție după naștere.",
-    "service3Description2": "Consiliere pentru îngrijirea sugarului: Asistență în înțelegerea și gestionarea nevoilor fizice și emoționale ale bebelușului.",
-    "service3Description3": "Gestionarea atașamentului: Crearea unei relații sigure părinte-copil, recunoașterea și soluționarea problemelor de atașament.",
-    "service4Title": "Copilăria și dezvoltarea",
-    "service4Description1": "Monitorizarea dezvoltării: Observarea și sprijinirea dezvoltării fizice, emoționale și sociale a copilului.",
-    "service4Description2": "Gestionarea conflictelor legate de nou-născut: Asistență în rezolvarea conflictelor parentale generate de situații noi.",
-    "service4Description3": "Gestionarea conflictelor de parenting: Armonizarea relației părinte-copil și dezvoltarea unor strategii eficiente de educație.",
-    "service5title": "Gestionarea problemelor specifice vârstei",
-    "service5Description1": "Copilărie",
-    "service5Description11": "Perioada de opoziție („criza de la doi ani”): Înțelegerea și gestionarea situațiilor care necesită răbdare și stabilirea limitelor.",
-    "service5Description12": "Prepubertatea și perioada de preadolescență: Sprijinirea schimbărilor emoționale și sociale ale copilului.",
-    "service5Description2": "Adolescența și tinerețea",
-    "service5Description21": "Pubertatea și adolescența: Sprijinirea formării identității și gestionarea problemelor de relație.",
-    "service5Description22": "Tinerețea: Sprijin emoțional pentru luarea deciziilor, planificarea carierei și începutul unei vieți independente.",
-    "service5Description3": "Adulți și vârstnici",
-    "service5Description31": "Confruntarea cu boli în stadiu terminal: Sprijin emoțional și psihologic pentru gestionarea situațiilor dificile.",
-    "service5Description32": "Consiliere pentru doliu: Asistență în procesarea pierderii și acceptarea unei noi etape a vieții."
-  },
-
-  "babyCounselingView": {
-    "babyCounseling": "Consiliere pentru sugari",
-    "servicesTitle": "Consiliere pentru sugari",
-    "servicesDescription": "În consilierea pentru sugari, scopul meu este să ajut părinții să înțeleagă și să sprijine dezvoltarea optimă a copilului lor, oferind în același timp soluții pentru provocările zilnice legate de bebeluș. Mă concentrez pe următoarele domenii:",
-    "service1Title": "Dezvoltarea și creșterea optimă a sugarului",
-    "service1Description1": "Dezvoltarea emoțională",
-    "service1Description11": "Asistență în înțelegerea procesului de atașament și crearea unei relații sigure părinte-copil.",
-    "service1Description12": "Recomandarea de jocuri și activități care sprijină dezvoltarea inteligenței emoționale.",
-    "service1Description2": "Dezvoltarea motorie",
-    "service1Description21": "Ghidare pentru exerciții de dezvoltare motorie adecvate vârstei sugarului (stat pe burtică, târâre, mers de-a bușilea).",
-    "service1Description22": "Sfaturi pentru crearea unui mediu adecvat care să sprijine mișcarea și dezvoltarea abilităților motorii.",
-    "service1Description3": "Dezvoltarea senzorială",
-    "service1Description31": "Sugestii pentru dezvoltarea senzorială, cum ar fi utilizarea obiectelor colorate, a muzicii line și a jocurilor bazate pe atingere.",
-    "service2Title": "Stabilirea rutinei sugarului",
-    "service2Description1": "Înțelegerea și stabilirea unei rutine zilnice",
-    "service2Description11": "Activitățile repetitive oferă un sentiment de siguranță sugarilor. Ajut părinții să creeze un program care respectă ritmul natural al copilului.",
-    "service2Description2": "Obiceiuri alimentare",
-    "service2Description21": "Înțelegerea programării și frecvenței hrănirilor în funcție de vârsta și nevoile copilului (alăptare și hrănire cu formulă).",
-    "service2Description22": "Sfaturi pentru începutul diversificării alimentației.",
-    "service2Description3": "Timp de joacă",
-    "service2Description31": "Activități care stimulează dezvoltarea cognitivă și fizică a sugarului.",
-    "service2Description32": "Stabilirea echilibrului corect între perioadele active și timpul de odihnă.",
-    "service3Title": "Terapia somnului și obiceiuri",
-    "service3Description1": "Stabilirea unor obiceiuri sănătoase de somn",
-    "service3Description11": "Sprijinirea părinților în stabilirea unei rutine de culcare, cum ar fi băița, poveștile de seară și crearea unui mediu liniștit.",
-    "service3Description12": "Sugestii pentru sprijinirea ritmului circadian al sugarului (lumina naturală, activitate pe timpul zilei).",
-    "service3Description2": "Gestionarea trezirilor nocturne",
-    "service3Description21": "Sfaturi pentru calmarea bebelușului și readormirea acestuia cu stimulare minimă.",
-    "service3Description22": "Sfaturi pentru părinți despre momentul potrivit pentru reducerea hrănirilor nocturne.",
-    "service3Description3": "Rezolvarea problemelor de somn",
-    "service3Description31": "Consiliere pentru probleme frecvente, cum ar fi dificultatea de a adormi, plânsul nocturn și problemele de somn din timpul zilei.",
-    "service4Title": "Sprijin pentru părinți și sfaturi practice",
-    "service4Description1": "Pregătirea emoțională a părinților",
-    "service4Description11": "Gestionarea stresului parental și creșterea încrederii în îngrijirea sugarului.",
-    "service4Description12": "Sprijin psihologic pentru consolidarea relației părinte-copil.",
-    "service4Description2": "Ghidare practică",
-    "service4Description21": "Sfaturi pentru schimbarea scutecelor, băiță și îmbrăcare, care facilitează sarcinile zilnice.",
-    "service4Description22": "Sugestii pentru crearea unui mediu sigur pentru bebeluș acasă și în deplasare.",
-    "whyImportantTitle": "De ce este importantă consilierea pentru sugari?",
-    "whyImportantDescription": "Primul an din viața unui sugar este esențial pentru dezvoltarea sa fizică, emoțională și socială. Rolul meu este să sprijin părinții în această perioadă plină de provocări, dar minunată, și să îi ajut să ia cele mai bune decizii."
-  },
-
-  "sectionNewsEvents": {
-    "newsEvents": "Știri, evenimente",
-    "newsEventsText": "Pagina de știri, evenimente"
-  },
-
-  "sectionContacts": {
-    "contacts": "Contacte",
-    "contactsTitle": "Contacte",
-    "contactsDescription": "Dacă simțiți că aveți nevoie de ajutor cu oricare dintre subiectele de mai sus, nu ezitați să mă contactați! Sunt disponibil pentru consultații individuale și familiale.",
-    "contactsText": "Datele mele de contact:"
-  }
+  "privacy": "Informare privind prelucrarea datelor personale",
+  "firstCall": "Înainte de prima ședință, vă ofer o discuție gratuită de 15 minute."
 }
