@@ -1,52 +1,21 @@
-import { createRouter, createWebHashHistory, RouteRecordRaw } from 'vue-router';
-import App from "@/App.vue";
-import ServicesView from "@/views/ServicesView.vue";
-// Not used
-// import BabyCounselingView from '../views/BabyCounselingView.vue'
+import paths from '../paths.json';
+import type { Language } from '../i18n';
 
-const routes: RouteRecordRaw[] = [
-  {
-    path: '/',
-    name: 'Home',
-    component: App,
-  },
-  {
-    path: '/services',
-    name: 'Services',
-    component: ServicesView,
-  },
-  // Not used
-  // {
-  //   path: '/babyCounseling',
-  //   name: 'BabyCounseling',
-  //   component: BabyCounselingView,
-  // },
-];
+function language(code: string | null): Language | undefined {
+  return code && Object.prototype.hasOwnProperty.call(paths, code)
+    ? code as Language : undefined;
+}
 
-const router = createRouter({
-  history: createWebHashHistory(),
-  routes,
-  scrollBehavior(to, from, savedPosition) {
-    if (to.hash) {
-      return new Promise((resolve) => {
-        setTimeout(() => {
-          const element = document.querySelector(to.hash);
-          if (element) {
-            // const offset = 40; // A navbar magassága (állítsd be megfelelően)
-            // const top = element.getBoundingClientRect().top + window.scrollY - offset;
-            const top = element.getBoundingClientRect().top + window.scrollY;
-            resolve({ left: 0, top, behavior: "smooth" });
-          } else {
-            resolve({ left: 0, top: 0 });
-          }
-        }, 100); // Kis késleltetés, hogy biztosan betöltődjön a tartalom
-      });
-    }
-    if (savedPosition) {
-      return savedPosition;
-    }
-    return { left: 0, top: 0 };
-  },
-});
-
-export default router;
+// GitHub Pages serves real directories. Only legacy URLs need client-side mapping.
+export function resolvePage(url: URL) {
+  const pathLang = language(url.pathname.split('/')[1]);
+  const requested = language(url.searchParams.get('lang'));
+  const anchor = url.hash.replace(/^#\/(?:#)?/, '').replace(/^#/, '');
+  const section = ['studies', 'expertises', 'affiliations'].includes(anchor) ? 'aboutMe' : anchor;
+  const locale = pathLang || requested || 'en';
+  const old = url.href;
+  url.pathname = paths[locale];
+  url.searchParams.delete('lang');
+  url.hash = section;
+  return { locale, redirect: old === url.href ? null : url.href };
+}

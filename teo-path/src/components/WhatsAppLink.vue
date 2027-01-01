@@ -13,7 +13,11 @@ export default {
     :class="floating ? 'whatsapp-floating' : showNumber ? 'whatsapp-contact' : 'whatsapp-button'"
     :aria-label="floating ? $t('whatsapp') : undefined"
   >
-    <img v-if="floating || showNumber" src="@/assets/contacts/whatsapp-button.png" alt="" width="30" height="30" />
+    <svg v-if="floating || showNumber" width="30" height="30" viewBox="0 0 32 32" aria-hidden="true">
+      <circle cx="16" cy="16" r="16" fill="#087654"/>
+      <path d="M7 25l1.4-5A10 10 0 1 1 12 24Z" fill="none" stroke="white" stroke-width="1.7" stroke-linejoin="round"/>
+      <path fill="white" d="M12 10q-3 1-1 5 2 5 8 7 3 0 3-3l-3.5-2-1.6 1.8q-3-1.3-4-4.1l1.6-1.3L13 10Z"/>
+    </svg>
     <strong v-if="showNumber">WhatsApp: +{{ number }}</strong>
     <template v-else-if="!floating">{{ $t('whatsapp') }}</template>
   </a>
@@ -51,7 +55,7 @@ export default {
   box-shadow: 0 4px 8px rgb(0 0 0 / 25%);
 }
 
-.whatsapp-floating img {
+.whatsapp-floating svg {
   width: 56px;
   height: 56px;
 }

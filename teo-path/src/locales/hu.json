@@ -1,151 +1,135 @@
 {
-  "logoText": "TeoPath – Az élet minden szakaszában veled.",
-  "navBar": {
-    "language": {
-      "language": "Nyelv",
-      "english": "Angol",
-      "hungarian": "Magyar",
-      "romanian": "Román"
-    }
-  },
-
+  "name": "Tóth Erika",
+  "title": "Online tanácsadás pároknak, családoknak és egyéneknek",
+  "intro": "Újra és újra ugyanazon vitáztok? Vagy egy változás a családban téged is megvisel? Egyedül, a pároddal vagy családként is fordulhatsz hozzám.",
+  "offer": "Londonból, kizárólag online dolgozom. Gyermekeket, serdülőket és felnőtteket fogadok magyarul, románul és angolul.",
   "whatsapp": "Írok WhatsAppon",
-
-  "carousel": {
-    "slide1": {
-      "caption": "Miben segíthetek?",
-      "text": "Kérdésével forduljon hozzám bizalommal."
+  "contact": "Kapcsolatfelvétel",
+  "aboutTitle": "Rólam",
+  "about": [
+    "Pszichológiai és tanácsadói tanulmányaimat a kolozsvári Babeș–Bolyai Tudományegyetemen végeztem. Pszichológiából alapképzési diplomát, tanácsadás és pszichológiai intervenció területén pedig mesterképzési diplomát szereztem. Rendszerszemléletű család- és párterápiás képzésben vettem részt a Gamma Intézetben. Szakmai munkámat szupervízió és esetmegbeszélés támogatja.",
+    "Gyermekekkel, serdülőkkel és felnőttekkel dolgoztam iskolákban, gyermekotthonokban, autizmussal élőket támogató intézményekben, családi környezetben, valamint anyákat és csecsemőket segítő intézményben. Munkám során autizmussal, PICA-viselkedéssel (nem ételnek szánt anyagok, például papír vagy föld rendszeres evése), skizofréniával, traumatikus élethelyzetekkel, valamint családi és párkapcsolati nehézségekkel is találkoztam.",
+    "A Mother and Baby Home-ban (anyákat és csecsemőiket támogató intézményben) végzett munkám, valamint korábbi csecsemőgondozási tapasztalatom segít megértenem, milyen nagy változást jelenthet egy kisbaba érkezése. Támogatom a szülőket a szülővé válás, a családi alkalmazkodás, a csecsemővel való kapcsolódás és az új szerepek kialakításának időszakában.",
+    "Magyarul, románul és angolul is fogadok klienseket. Keresztény értékeim – az együttérzés, a remény, a megbocsátás és az emberi méltóság tisztelete – meghatározzák a hozzáállásomat, de nem feltételei a közös munkának. Bármilyen vallási vagy kulturális háttérből érkező embereket és családokat szeretettel fogadok."
+  ],
+  "services": "Miben tudok segíteni?",
+  "topics": [
+    {
+      "title": "Párkapcsolati tanácsadás",
+      "body": [
+        "Visszatérő viták, elhidegülés, bizalomvesztés, nehéz kommunikáció vagy az az érzés, hogy már nem értitek egymást. A párkapcsolati nehézségek mögött sokféle ok állhat. Egyes pároknál az intimitással vagy a szexualitással kapcsolatos problémák is fontos szerepet játszhatnak; másoknál a stressz, a korábbi sérülések, a családi minták vagy egy jelentős élethelyzeti változás kerül előtérbe.",
+        "Ha már a különválás vagy a válás is felmerült, de szeretnétek még egy utolsó, őszinte kísérletet tenni a kapcsolat megértésére és rendezésére, a párkonzultáció segíthet feltárni, mi tartja fenn a konfliktusokat, és milyen változásra lenne szükség. A közös munka nem garantálja, hogy a kapcsolat mindenáron fennmarad, de támogathatja a tisztább megértést és a felelősebb döntést."
+      ],
+      "preview": "Visszatérő viták, elhidegülés vagy bizalomvesztés."
     },
-    "slide2": {
-      "caption": "TeoPath",
-      "text": "Az élet minden szakaszában veled."
+    {
+      "title": "Családi konzultáció",
+      "body": [
+        "Családi konfliktusok, a szülő–gyermek kapcsolat nehézségei, kommunikációs problémák és megváltozott családi szerepek esetén. A cél, hogy minden érintett nézőpontja meghallgatást kapjon, és a családtagok közösen találjanak jobban működő megoldásokat."
+      ],
+      "preview": "Nehéz nyugodtan megbeszélni otthon a szabályokat vagy a mindennapi feladatokat?"
+    },
+    {
+      "title": "Csecsemő érkezése és szülővé válás",
+      "body": [
+        "Egy újszülött érkezése örömteli, ugyanakkor megterhelő változásokat is hozhat. A kialvatlanság, a bizonytalanság, a szerepek átrendeződése és a párkapcsolat megváltozása hatással lehet az egész családra. A Mother and Baby Home-ban és a csecsemőgondozásban szerzett tapasztalataimra támaszkodva támogatom a szülőket a családi alkalmazkodásban és a szülő–csecsemő kapcsolat erősítésében."
+      ],
+      "preview": "Alkalmazkodás az új szerepekhez és kapcsolódás a kisbabához."
+    },
+    {
+      "title": "Szülés utáni lelki nehézségek",
+      "body": [
+        "Támogatást nyújthatok azoknak, akik a szülés utáni időszakban depresszív érzésekkel, szorongással, pánikérzésekkel vagy a szülővé válás lelki megterhelésével küzdenek. A közös konzultáció során figyelmet kaphat az anya jólléte, a csecsemővel való kapcsolódás, a párkapcsolat és a család alkalmazkodása is."
+      ],
+      "preview": "Lehangoltság, szorongás és a szülővé válás lelki terhei."
+    },
+    {
+      "title": "Életfordulók, trauma és más nehéz időszakok",
+      "body": [
+        "Kamaszkor, önállósodás, veszteség, újrakezdés, traumatikus tapasztalatok és más megterhelő élethelyzetek egyaránt hatással lehetnek az emberre és a családi kapcsolatokra. A konzultációban közösen kereshetjük, hogyan lehet jobban megérteni ezeket a hatásokat, és milyen erőforrásokra lehet támaszkodni."
+      ],
+      "preview": "Kamaszkor, önállósodás, veszteség vagy újrakezdés."
+    },
+    {
+      "title": "Összetett szükségletek a családban",
+      "body": [
+        "Segíthetek azoknak a családoknak is, amelyek autizmussal, PICA-viselkedéssel (nem ételnek szánt anyagok, például papír vagy föld rendszeres evése), skizofréniával vagy más összetett pszichés és fejlődési nehézséggel élő családtagot támogatnak. A közös munka a családi kapcsolatokra, a kommunikációra és a mindennapi megküzdésre összpontosít."
+      ],
+      "preview": "Kapcsolatok és mindennapi kihívások egy családtag támogatása során."
     }
+  ],
+  "members": "Szakmai tagságok",
+  "bps": [
+    "British Psychological Society (BPS) — Graduate Member, 2024",
+    "Faculty for Children, Young People, and their Families (CYPF) — Associate Member",
+    "Psychology of Education Section — Full Member",
+    "Division of Educational and Child Psychology (DECP) — General Member"
+  ],
+  "college": "A Román Pszichológusok Kollégiumának (COPSI) tagja",
+  "fields": [
+    "Oktatáspszichológia",
+    "Klinikai pszichológia",
+    "Tanácsadás-pszichológia",
+    "Pszichoterápia – folyamatban"
+  ],
+  "work": "Hogyan dolgozom?",
+  "methods": [
+    "Rendszerszemléletben dolgozom. Ez azt jelenti, hogy az egyéni nehézségeket a kapcsolataink és az élethelyzetünk összefüggésében is vizsgáljuk. Megnézzük például, hogyan hatnak egymásra a családtagok reakciói, miért ismétlődik ugyanaz a vita, és hol lenne lehetőség változtatni.",
+    "A konzultációban az adott helyzethez igazítva alkalmazok rendszerszemléletű, érzelemfókuszú, narratív és kognitív viselkedésterápiás elemeket, PACE/DDP-szemléletet, pszichoedukációt, mindfulness-gyakorlatokat és önismereti munkát. Párkapcsolati konzultációban az intimitással és szexualitással kapcsolatos témák is szóba kerülhetnek, ha ezek hatással vannak a kapcsolatra.",
+    "Nem kész recepteket kínálok. Arra törekszem, hogy minden résztvevő nézőpontját megértsem, és velük együtt találjak olyan lépéseket, amelyek a mindennapi életben is megvalósíthatók."
+  ],
+  "why": "Miért érdemes velem dolgozni?",
+  "reasons": [
+    "Többféle élethelyzetben szereztem tapasztalatot: gyermekekkel, serdülőkkel, felnőttekkel és családokkal dolgoztam.",
+    "A család egészét veszem figyelembe: nemcsak az egyéni nehézségekre, hanem a kapcsolatokra és a visszatérő mintákra is figyelek.",
+    "Több módszerből merítek: a munkát az adott ember, pár vagy család szükségleteihez igazítom.",
+    "Csecsemőkkel és szülőkkel is van tapasztalatom: ismerem a kisbaba érkezésével járó családi változásokat.",
+    "Fontos számomra a biztonságos, elfogadó légkör: ítélkezés és hibáztatás nélkül dolgozunk.",
+    "Három nyelven tudok konzultálni: magyarul, románul és angolul."
+  ],
+  "start": "Kezdjük egy beszélgetéssel",
+  "closing": "Az Egyesült Királyságból, Magyarországról és Romániából is jelentkezhetsz. Első üzenetként ennyi is elég: „Szeretnék magyarul egyeztetni egy ismerkedő beszélgetést.” Személyes részleteket nem kell megosztanod.",
+  "menu": "Menü",
+  "language": "Nyelv",
+  "room": "Beszélgetés a tanácsadó szobában",
+  "contactNav": "Kapcsolat",
+  "faq": {
+    "nav": "GYIK",
+    "title": "Gyakori kérdések",
+    "intro": "Az első konzultáció előtt 15 perces, ingyenes ismerkedő beszélgetést kínálok.",
+    "items": [
+      {
+        "question": "Hogyan kezdhetjük el a közös munkát?",
+        "answer": "Írj WhatsAppon vagy e-mailben, és egyeztetünk egy időpontot az ingyenes beszélgetésre."
+      },
+      {
+        "question": "Mennyi ideig tart egy konzultáció?",
+        "answer": "Egy alkalom 50 percig tart. A 15 perces ismerkedő beszélgetés ettől külön, az első alkalom előtt zajlik."
+      },
+      {
+        "question": "Hogyan zajlik az online találkozó?",
+        "answer": "Jelenleg kizárólag online dolgozom. A legegyszerűbb WhatsAppon kapcsolódnunk, de ha neked kényelmesebb, a Zoom, a Messenger vagy a Google Meet is szóba jöhet."
+      },
+      {
+        "question": "Mennyibe kerül egy konzultáció?",
+        "answer": "A díjak országonként eltérnek. A párkonzultáció és a családi konzultáció díja azonos. Írj WhatsAppon, és megadom a rád vonatkozó pontos díjat."
+      },
+      {
+        "question": "Honnan és milyen nyelven jelentkezhetek?",
+        "answer": "Az Egyesült Királyságból, Magyarországról és Romániából is jelentkezhetsz. Magyarul, románul vagy angolul beszélgethetünk."
+      },
+      {
+        "question": "Kiskorúként is jelentkezhetek?",
+        "answer": "Igen, szülői beleegyezéssel jelentkezhetsz."
+      }
+    ]
   },
-
-  "aboutMeShortly": "Röviden rólam",
-  "sectionAboutMe": {
-    "aboutMe": "Rólam",
-    "slogen": "Pszichológiai tanácsadóként elkötelezett vagyok, hogy segítsek az embereknek megtalálni az egyensúlyt és harmóniát életük minden szakaszában. Egyetemi tanulmányaimat a kolozsvári Babeș-Bolyai Tudományegyetemen végeztem, ahol tanácsadásra és intervenciókra specializálódtam a mesterképzés során. Jelenleg a Iași-i Gamma Intézet hallgatója vagyok, ahol szisztematikus családterapeuta képzésen veszek részt.",
-    "aboutMeText": "Hét éve Londonban élek, ahol középiskolás diákokkal dolgozom, és magánvállalkozásban csecsemőtanácsadást nyújtok. Célom, hogy családokat, gyermekeket és egyéneket támogassak érzelmi nehézségek leküzdésében, harmonikus kapcsolatok kialakításában és az egészséges életmód megvalósításában. Keresztény édesanyaként hiszek a testi, lelki és érzelmi egyensúly fontosságában, amely boldog és kiegyensúlyozott életet eredményez."
+  "seo": {
+    "title": "Online párkapcsolati és családi tanácsadás | Tóth Erika",
+    "description": "Egyéni, párkapcsolati és családi tanácsadás online, magyarul, románul vagy angolul. Írj WhatsAppon egy ingyenes, 15 perces ismerkedő beszélgetésért.",
+    "heading": "Online tanácsadás",
+    "subtitle": "Pároknak, családoknak és egyéneknek"
   },
-
-  "sectionStudies": {
-    "studies": "Tanulmányaim",
-    "studiesText": "Az emberi viselkedés megértése és az egyének támogatása iránti szenvedélyem vezérelt, amikor átfogó pszichológiai képzést végeztem. Tanulmányaim során a pszichológiai tanácsadás, a fejlődéslélektan és a családterápia területeire specializálódtam.",
-    "bachelorsDegree":  "Alapképzés",
-    "university":  "Babeș-Bolyai Egyetem, Kolozsvár, Románia",
-    "mainSubjects": "Ezen belül:",
-    "bachelorsMainSubjects":  "Általános pszichológia, iskolapszichológia, munkahelyi pszichológia, fejlődéspszichológia, valláspszichológia, egészségpszichológia, klinikai pszichológia és pszichoterápia.",
-    "mastersDegree":  "Mesterfok",
-    "mastersDegreeText":  "Tanácsadás és Pszichológiai Intervenció, Babeș-Bolyai Egyetem, Kolozsvár",
-    "mastersMainSubjects":  "Ezen belül:",
-    "additionalTrainings":  "Továbbképzések",
-    "addTrain1":  "Akkreditált mindfulness tanfolyam (Románia)",
-    "addTrain2":  "Haladó kognitív viselkedésterápia tanfolyam (Egyesült Királyság)",
-    "currentStudies":  "Jelenlegi tanulmányaim",
-    "currStudText":  "Jelenleg a Gamma Intézet hallgatója vagyok Iași-ban, ahol szisztematikus családterápiát tanulok, hogy tovább bővítsem ismereteimet a családi rendszerek támogatásában."
-  },
-
-  "sectionExpertises": {
-    "expertises": "Szakterületeim",
-    "professionalExpertise": "Szakterületeim",
-    "profExp1": "Az emberi viselkedés megértése és az egyének támogatása iránti szenvedélyem arra ösztönzött, hogy átfogó tanulmányokat folytassak a pszichológia területén, különös tekintettel a tanácsadásra és az intervenciókra.",
-    "profExp2": "Szakmai tudásom hidat képez a pszichológia és a gondoskodás között, holisztikus megközelítést alkalmazva a mentális és fizikai egészség területén. Szakterületeim a következők:",
-    "profExp21": "Családterápia és tanácsadás: Családok támogatása a konfliktusok megoldásában, az érzelmi szabályozás elősegítésében és a kommunikáció erősítésében.",
-    "profExp22": "Kognitív-viselkedésterápia (CBT): Az egyének segítése a negatív gondolkodási minták átalakításában, hogy elősegítsék személyes fejlődésüket és érzelmi egyensúlyukat."
-  },
-
-  "sectionAffiliations": {
-    "affiliations": "Szakmai tagságok",
-    "professionalAffiliations": "Szakmai tagságok",
-    "profAff1": "Brit Pszichológiai Társaság (BPS) – Végzett Tag (2024)",
-    "profAff2": "Gyermekekkel, fiatalokkal és családjaikkal foglalkozó kar (CYPF) – Társult Tag",
-    "profAff3": "Oktatáspszichológiai Szekció – Teljes jogú Tag",
-    "profAff4": "Oktatási és Gyermekpszichológiai Tagozat (DECP) – Általános Tag"
-  },
-
-  "sectionServices": {
-    "services": "Szolgáltatásaim",
-    "servicesTitle": "Szolgáltatásaim – Pszichológiai és családi tanácsadás",
-    "servicesDescription": "Pszichológusként és családi tanácsadóként átfogó támogatást nyújtok különböző életszakaszok és helyzetek kihívásainak kezelésében. Szolgáltatásaimat az alábbi területeken kínálom, kronológiai sorrendben:",
-    "service1Title": "Párkapcsolati és családtervezési tanácsadás",
-    "service1Description1": "Kezdetleges párkapcsolati problémák kezelése: Segítség a kommunikáció, konfliktuskezelés és az érzelmi kapcsolatok megerősítésében.",
-    "service1Description2": "Családtervezés: Felkészülés a családalapításra, érzelmi és gyakorlati szempontok figyelembevételével.",
-    "service2Title": "Új családtag érkezése",
-    "service2Description1": "Új családtag várása: A várandósság érzelmi, szociális és gyakorlati kihívásainak kezelése.",
-    "service2Description2": "Magzat fejlődése: Tájékoztatás és lelki támogatás a szülők számára a magzati fejlődés időszakában.",
-    "service2Description3": "Szülővé válásra való felkészülés: Felkészítés a szülői szerepre, önismeret fejlesztése és a szülői felelősségek áttekintése.",
-    "service3Title": "Szülés utáni időszak",
-    "service3Description1": "Szülés utáni depresszió kezelése: Érzelmi támogatás és terápiás megoldások a szülés utáni hangulatingadozások enyhítésére.",
-    "service3Description2": "Csecsemőgondozási tanácsadás: Segítség a baba fizikai és érzelmi szükségleteinek megértésében és kezelésében.",
-    "service3Description3": "Kötődés kezelése: A biztonságos szülő-gyermek kapcsolat kialakítása, a kötődési problémák felismerése és megoldása.",
-    "service4Title": "Gyermekkor és fejlődés",
-    "service4Description1": "Fejlődés nyomon követése: A gyermek testi, érzelmi és szociális fejlődésének figyelemmel kísérése és támogatása.",
-    "service4Description2": "Újszülöttkörüli konfliktusok kezelése: Segítség az új helyzetekből fakadó szülői konfliktusok megoldásában.",
-    "service4Description3": "Nevelési konfliktusok kezelése: A szülő-gyermek kapcsolat harmonizálása, hatékony nevelési stratégiák kialakítása.",
-    "service5title": "Életkori specifikus problémák kezelése",
-    "service5Description1": "Gyermekkor",
-    "service5Description11": "Dackorszak: Türelmet és határokat igénylő helyzetek megértése és kezelése.",
-    "service5Description12": "Prepubertás és kiskamasz kor: A gyermek érzelmi és szociális változásainak támogatása.",
-    "service5Description2": "Serdülőkor és fiatal felnőttkor",
-    "service5Description21": "Pubertás és kamaszkor: Az identitás kialakulásának támogatása, kapcsolati problémák kezelése.",
-    "service5Description22": "Fiatal felnőttkor: Döntéshozatal, karriertervezés és önálló életkezdés érzelmi támogatása.",
-    "service5Description3": "Felnőttkor és időskor",
-    "service5Description31": "Utolsó stádiumban lévő betegségekkel való szembenézés: Érzelmi és pszichológiai támogatás a nehéz helyzetek kezeléséhez.",
-    "service5Description32": "Gyászfeldolgozás: Segítség a veszteség feldolgozásában, az új életszakasz elfogadásában."
-  },
-
-  "babyCounselingView": {
-    "babyCounseling": "Csecsemőtanácsadás",
-    "servicesTitle": "Csecsemőtanácsadás",
-    "servicesDescription": "A csecsemőtanácsadás során célom, hogy segítsek a szülőknek megérteni és támogatni gyermekük optimális fejlődését, valamint megoldást kínáljak a csecsemővel kapcsolatos mindennapi kihívásokra. Az alábbi területekre összpontosítok:",
-    "service1Title": "A csecsemő optimális fejlődése és fejlesztése",
-    "service1Description1": "Érzelmi fejlődés",
-    "service1Description11": "Segítség a kötődési folyamat megértésében és a biztonságos szülő-gyermek kapcsolat kialakításában.",
-    "service1Description12": "Játékok és tevékenységek ajánlása, amelyek támogatják az érzelmi intelligencia fejlődését.",
-    "service1Description2": "Mozgásfejlődés",
-    "service1Description21": "Útmutatás a csecsemő életkorának megfelelő mozgásfejlesztő gyakorlatokhoz (hason fekvés, kúszás, mászás).",
-    "service1Description22": "Tanácsok a megfelelő környezet kialakításához, amely segíti a mozgás és a motoros készségek fejlődését.",
-    "service1Description3": "Érzékszervi fejlesztés",
-    "service1Description31": "Javaslatok az érzékszervek fejlesztésére, például színes tárgyak, halk zenék, érintés alapú játékok segítségével.",
-    "service2Title": "A csecsemő rutinjának kialakítása",
-    "service2Description1": "Napi rutin megértése és kialakítása",
-    "service2Description11": "A csecsemők számára az ismétlődő tevékenységek biztonságérzetet nyújtanak. Segítek a szülőknek olyan napirend összeállításában, amely figyelembe veszi a baba természetes ritmusát.",
-    "service2Description2": "Étkezési szokások",
-    "service2Description21": "Az etetések időzítésének és gyakoriságának megértése az életkor és a baba igényei alapján (anyatejes és tápszeres etetés).",
-    "service2Description22": "Tanácsok a hozzátáplálás kezdetére vonatkozóan.",
-    "service2Description3": "Játékidő",
-    "service2Description31": "Tevékenységek, amelyek serkentik a csecsemő kognitív és fizikai fejlődését.",
-    "service2Description32": "Az aktív időszakok és pihenőidők megfelelő arányának kialakítása.",
-    "service3Title": "Alvás terápia és szokások",
-    "service3Description1": "Egészséges alvási szokások kialakítása",
-    "service3Description11": "Segítség a szülőknek az alvási rutin bevezetésében, például fürdetés, esti mese, nyugodt környezet.",
-    "service3Description12": "Javaslatok a csecsemő cirkadián ritmusának támogatására (napfény, aktivitás nappal).",
-    "service3Description2": "Éjszakai ébredések kezelése",
-    "service3Description21": "Tippek a baba megnyugtatásához és visszaaltatásához minimális stimulációval.",
-    "service3Description22": "A szülőknek nyújtott tanácsok, hogy mikor érdemes éjszakai etetést csökkenteni.",
-    "service3Description3": "Alvásproblémák megoldása",
-    "service3Description31": "Tanácsadás olyan gyakori problémákra, mint a nehezen elalvás, éjszakai sírás, nappali alvási gondok.",
-    "service4Title": "Szülői támogatás és gyakorlati tanácsok",
-    "service4Description1": "Szülők érzelmi felkészítése",
-    "service4Description11": "A szülői stressz kezelése és az önbizalom növelése a csecsemő gondozásában.",
-    "service4Description12": "Pszichológiai támogatás a szülő-gyermek kapcsolat erősítéséhez.",
-    "service4Description2": "Gyakorlati útmutatás",
-    "service4Description21": "Pelenkázási, fürdetési és öltöztetési tanácsok, amelyek megkönnyítik a mindennapi teendőket.",
-    "service4Description22": "Javaslatok a baba biztonságos környezetének kialakításához otthon és útközben.",
-    "whyImportantTitle": "Miért fontos a csecsemőtanácsadás?",
-    "whyImportantDescription": "A csecsemő életének első éve alapvető fontosságú a testi, érzelmi és szociális fejlődése szempontjából. Az én feladatom, hogy a szülőket támogassam ebben a kihívásokkal teli, de csodálatos időszakban, és segítséget nyújtsak a legjobb döntések meghozatalában."
-  },
-
-  "sectionNewsEvents": {
-    "newsEvents": "Hírek, események",
-    "newsEventsText": "Hírek, események oldal"
-  },
-
-  "sectionContacts": {
-    "contacts": "Kapcsolat",
-    "contactsTitle": "Kapcsolat",
-    "contactsDescription": "Ha úgy érzi, segítségre van szüksége a fent említett témák valamelyikében, forduljon hozzám bizalommal! Egyéni és családi konzultációkkal állok rendelkezésére.",
-    "contactsText": "Elérhetőségeim:"
-  }
+  "privacy": "Adatkezelési tájékoztató",
+  "firstCall": "Az első konzultáció előtt 15 percben ingyenesen beszélgethetünk."
 }

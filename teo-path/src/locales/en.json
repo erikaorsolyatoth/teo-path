@@ -1,151 +1,135 @@
 {
-  "logoText": "TeoPath – With you through every stage of life.",
-  "navBar": {
-    "language": {
-      "language": "Language",
-      "english": "English",
-      "hungarian": "Hungarian",
-      "romanian": "Romanian"
-    }
-  },
-
-  "whatsapp": "Chat on WhatsApp",
-
-  "carousel": {
-    "slide1": {
-      "caption": "How can I help?",
-      "text": "Feel free to send me a message."
+  "name": "Erika Toth",
+  "title": "Online counselling for couples, families and individuals",
+  "intro": "Do you keep having the same argument? Has a change at home been hard on you? You can talk to me on your own, with your partner or as a family.",
+  "offer": "Based in London, I work exclusively online with children, teenagers and adults in English, Hungarian and Romanian.",
+  "whatsapp": "Message me on WhatsApp",
+  "contact": "Contact me",
+  "aboutTitle": "About me",
+  "about": [
+    "I studied psychology and counselling at Babeș–Bolyai University in Cluj-Napoca, completing a bachelor’s degree in Psychology and a master’s degree in Counselling and Psychological Intervention. I have undertaken training in systemic family and couple therapy at the Gamma Institute. My professional work is supported by supervision and case discussions.",
+    "I have worked with children, teenagers and adults in schools, children’s residential care, autism support services, family settings and a Mother and Baby Home. My experience includes difficulties associated with autism, PICA behaviours (regularly eating non-food items such as paper or soil), schizophrenia, traumatic experiences, family conflict and relationship challenges.",
+    "My work in a Mother and Baby Home, together with my earlier experience caring for infants, has helped me understand the changes a new baby can bring to family life. I support parents as they adjust to parenthood, changing family roles and responsibilities, and their relationship with their baby.",
+    "I offer sessions in Hungarian, Romanian and English. My Christian values — compassion, hope, forgiveness and respect for each person’s dignity — shape my approach, but sharing my faith is not a condition of working with me. I welcome people and families of all faiths and cultural backgrounds."
+  ],
+  "services": "How I can help",
+  "topics": [
+    {
+      "title": "Couples counselling",
+      "body": [
+        "Recurring arguments, emotional distance, loss of trust, communication difficulties or the feeling that partners no longer understand each other. Relationship difficulties can have many causes. For some couples, concerns about intimacy or sexuality may be an important factor; for others, stress, earlier hurt, family patterns or a major life change may be more central.",
+        "If you have considered separation or divorce but want to make one more sincere attempt to understand and repair the relationship, couple sessions can help you explore the conflicts and the changes that may be needed. Our work together cannot guarantee that a relationship will continue, but it can support clearer understanding and a more considered decision."
+      ],
+      "preview": "Recurring arguments, emotional distance or loss of trust."
     },
-    "slide2": {
-      "caption": "TeoPath",
-      "text": "With you through every stage of life."
+    {
+      "title": "Family counselling",
+      "body": [
+        "Support with family conflict, parent–child difficulties, communication problems and changing roles within the family. The aim is to make space for each person’s perspective and help the family find more workable ways forward together."
+      ],
+      "preview": "Is it hard to talk about family rules or everyday responsibilities without an argument?"
+    },
+    {
+      "title": "A new baby and becoming a parent",
+      "body": [
+        "The arrival of a newborn can be joyful while also bringing demanding changes. Lack of sleep, uncertainty, changing roles and changes in your relationship can affect the whole family. Drawing on my experience in a Mother and Baby Home and in infant care, I support parents as they adjust and strengthen their relationship with their baby."
+      ],
+      "preview": "Adjusting to new roles and bonding with your baby."
+    },
+    {
+      "title": "Emotional difficulties after childbirth",
+      "body": [
+        "After childbirth, I can support you with low mood, anxiety, feelings of panic or the emotional challenges of becoming a parent. We can explore the mother’s wellbeing, her bond with the baby, the couple’s relationship and how the family is adapting."
+      ],
+      "preview": "Low mood, anxiety and the emotional demands of parenthood."
+    },
+    {
+      "title": "Life transitions, trauma and difficult periods",
+      "body": [
+        "Adolescence, becoming more independent, loss, new beginnings, traumatic experiences and other stressful periods can affect both individuals and family relationships. In counselling, we can explore these effects and identify the strengths and resources that may help you move forward."
+      ],
+      "preview": "Adolescence, independence, loss or a new beginning."
+    },
+    {
+      "title": "Complex needs within the family",
+      "body": [
+        "I can support families who are caring for a relative with autism, PICA behaviours (regularly eating non-food items such as paper or soil), schizophrenia or other complex mental health or developmental difficulties. Our work can focus on family relationships, communication and the challenges of everyday life."
+      ],
+      "preview": "Relationships and everyday challenges when caring for a family member."
     }
+  ],
+  "members": "Professional memberships",
+  "bps": [
+    "British Psychological Society (BPS) — Graduate Member, 2024",
+    "Faculty for Children, Young People, and their Families (CYPF) — Associate Member",
+    "Psychology of Education Section — Full Member",
+    "Division of Educational and Child Psychology (DECP) — General Member"
+  ],
+  "college": "Member of the Romanian College of Psychologists (COPSI)",
+  "fields": [
+    "Educational psychology",
+    "Clinical psychology",
+    "Counselling psychology",
+    "Psychotherapy – in progress"
+  ],
+  "work": "How I work",
+  "methods": [
+    "I take a systemic approach. This means we explore how your relationships and circumstances shape what you are going through. For example, we might look at how family members respond to each other, why the same argument keeps coming up and what each person could do differently.",
+    "Depending on the situation, I draw on systemic and emotion-focused approaches, narrative and cognitive behavioural methods, PACE/DDP, psychoeducation, mindfulness exercises and self-awareness work. Couple sessions can also include conversations about intimacy and sexuality when these concerns are affecting the relationship.",
+    "I do not offer one-size-fits-all answers. I aim to understand each person’s perspective and work collaboratively towards practical steps that can be used in everyday life."
+  ],
+  "why": "Why work with me?",
+  "reasons": [
+    "Experience across different settings: I have worked with children, teenagers, adults and families.",
+    "A whole-family perspective: I consider individual difficulties alongside relationships and recurring patterns.",
+    "An adaptable approach: I draw on different methods to meet the needs of each person, couple or family.",
+    "Experience with infants and parents: I understand the family changes that can follow the arrival of a baby.",
+    "A safe and compassionate space: we work without judgement or blame.",
+    "Three languages: consultations are available in Hungarian, Romanian and English."
+  ],
+  "start": "Let’s start with a conversation",
+  "closing": "I work with people in the UK, Hungary and Romania. A first message can be as simple as “I’d like to arrange an introductory call in English.” There’s no need to share personal details.",
+  "menu": "Menu",
+  "language": "Language",
+  "room": "A conversation in the counselling room",
+  "contactNav": "Contact",
+  "faq": {
+    "nav": "FAQ",
+    "title": "Frequently asked questions",
+    "intro": "I offer a free 15-minute introductory call before your first session.",
+    "items": [
+      {
+        "question": "How do I get started?",
+        "answer": "Message me on WhatsApp or send me an email to arrange a time for your free introductory call."
+      },
+      {
+        "question": "How long is a session?",
+        "answer": "Each session lasts 50 minutes. The 15-minute introductory call takes place separately before the first session."
+      },
+      {
+        "question": "How do we meet online?",
+        "answer": "I currently offer online sessions only. WhatsApp is the easiest way to connect, but we can also use Zoom, Messenger or Google Meet if you prefer."
+      },
+      {
+        "question": "How much does a session cost?",
+        "answer": "Fees vary by country. Couples and family sessions cost the same. Please message me on WhatsApp to ask about the fee that applies to you."
+      },
+      {
+        "question": "Which countries and languages do you cover?",
+        "answer": "I work with clients in the UK, Hungary and Romania. You can choose to speak English, Hungarian or Romanian."
+      },
+      {
+        "question": "Can I contact you if I’m under 18?",
+        "answer": "Yes, you can get in touch with parental consent."
+      }
+    ]
   },
-
-  "aboutMeShortly": "About me shortly",
-  "sectionAboutMe": {
-    "aboutMe": "About me",
-    "slogen": "As a psychologist specializing in counseling, I am dedicated to helping individuals find balance and harmony at every stage of their lives. I completed my undergraduate and master’s studies at Babeș-Bolyai University in Cluj-Napoca, focusing on counseling and psychological interventions. I am currently a student at the Gamma Institute in Iași, where I am training to become a systemic family therapist.",
-    "aboutMeText": "For the past seven years, I have been living in London, working with teenagers in education and providing infant counseling through my private practice. My goal is to support families, children, and individuals in overcoming emotional challenges, building harmonious relationships, and achieving a healthier lifestyle. As a Christian mother, I believe in the importance of physical, mental, and emotional balance, which leads to a happy and fulfilled life."
+  "seo": {
+    "title": "Online couples & family counselling | Erika Toth – TeoPath",
+    "description": "Online counselling for individuals, couples and families in English, Hungarian or Romanian. Message me on WhatsApp for a free 15-minute introductory call.",
+    "heading": "Online counselling",
+    "subtitle": "For couples, families and individuals"
   },
-
-  "sectionStudies": {
-    "studies": "My studies",
-    "studiesText": "With a passion for understanding human behavior and supporting individuals through their challenges, I have pursued comprehensive academic training in psychology. I hold a Master's Degree in Counseling and Psychological Intervention from Babeș-Bolyai University, where my studies focused on areas such as family therapy, cognitive-behavioral therapy (CBT), psycho-oncology, and conflict management. Prior to this, I earned a Bachelor’s Degree in General and Educational Psychology, equipping me with a strong foundation in neurology, personality psychology, and developmental psychology. My educational journey also included specialized training in caregiving and health psychology, ensuring a well-rounded perspective on mental and physical well-being.",
-    "bachelorsDegree":  "Bachelor's Degree",
-    "university":  "Babeș-Bolyai University, Cluj-Napoca, Romania",
-    "mainSubjects": "Within this:",
-    "bachelorsMainSubjects":  "General psychology, educational psychology, clinical psychology, health psychology.",
-    "mastersDegree":  "Master's Degree",
-    "mastersDegreeText":  "Counseling and Psychological Intervention, Babeș-Bolyai University",
-    "mastersMainSubjects":  "Within this:",
-    "additionalTrainings":  "Additional Training",
-    "addTrain1":  "Accredited Mindfulness Training (Romania)",
-    "addTrain2":  "Advanced Cognitive-Behavioral Therapy Training (UK)",
-    "currentStudies":  "Current Studies",
-    "currStudText":  "I am currently a student at the Gamma Institute in Iași, where I am studying systemic family therapy to further deepen my knowledge in supporting family dynamics and relationships."
-  },
-
-  "sectionExpertises": {
-    "expertises": "Professional Expertises",
-    "professionalExpertise": "Professional Expertise",
-    "profExp1": "My passion for understanding human behavior and supporting individuals led me to pursue comprehensive studies in psychology, focusing on counseling and interventions.",
-    "profExp2": "My professional expertise bridges both psychology and caregiving, with a holistic approach to mental and physical health. I specialize in:",
-    "profExp21": "Family Therapy and Counseling: Supporting families through conflict resolution, emotional regulation, and strengthening communication.",
-    "profExp22": "Cognitive-Behavioral Therapy (CBT): Helping individuals reshape negative thought patterns to achieve personal growth and emotional balance."
-  },
-
-  "sectionAffiliations": {
-    "affiliations": "Professional Affiliations",
-    "professionalAffiliations": "Professional Affiliations",
-    "profAff1": "British Psychological Society (BPS) – Graduate Member (2024)",
-    "profAff2": "Faculty for Children, Young People, and their Families (CYPF) – Associate Member",
-    "profAff3": "Psychology of Education Section – Full Member",
-    "profAff4": "Division of Educational and Child Psychology (DECP) – General Member"
-  },
-
-  "sectionServices": {
-    "services": "My services",
-    "servicesTitle": "My services - Psychological and family counseling",
-    "servicesDescription": "As a psychologist and family counselor, I provide comprehensive support in managing the challenges of different life stages and situations. My services are offered in the following areas, in chronological order:",
-    "service1Title": "Relationship and Family Planning Counseling",
-    "service1Description1": "Addressing Early Relationship Issues: Assistance in improving communication, conflict resolution, and strengthening emotional connections.",
-    "service1Description2": "Family Planning: Preparation for starting a family, considering both emotional and practical aspects.",
-    "service2Title": "Arrival of a new family member",
-    "service2Description1": "Expecting a new family member: Managing the emotional, social, and practical challenges of pregnancy.",
-    "service2Description2": "Fetal development: Providing information and emotional support for parents during the period of fetal development.",
-    "service2Description3": "Preparation for Parenthood: Preparing for the role of a parent, developing self-awareness, and reviewing parental responsibilities.",
-    "service3Title": "Postpartum period",
-    "service3Description1": "Treatment of postpartum depression: Emotional support and therapeutic solutions to alleviate mood swings after childbirth.",
-    "service3Description2": "Infant care counseling: Assistance in understanding and addressing the physical and emotional needs of the baby.",
-    "service3Description3": "Managing attachment: Establishing a secure parent-child relationship, recognizing and addressing attachment issues.",
-    "service4Title": "Childhood and development",
-    "service4Description1": "Monitoring development: Observing and supporting the physical, emotional, and social development of the child.",
-    "service4Description2": "Managing newborn-related conflicts: Assistance in resolving parental conflicts arising from new situations.",
-    "service4Description3": "Managing parenting conflicts: Harmonizing the parent-child relationship and developing effective parenting strategies.",
-    "service5title": "Managing age-specific problems",
-    "service5Description1": "Childhood",
-    "service5Description11": "The 'terrible twos': Understanding and managing situations that require patience and setting boundaries.",
-    "service5Description12": "Pre-puberty and early adolescence: Supporting the emotional and social changes of the child.",
-    "service5Description2": "Adolescence and young adulthood",
-    "service5Description21": "Puberty and adolescence: Supporting identity formation and managing relationship issues.",
-    "service5Description22": "Young adulthood: Emotional support for decision-making, career planning, and starting an independent life.",
-    "service5Description3": "Adulthood and old age",
-    "service5Description31": "Facing terminal illnesses: Emotional and psychological support for coping with difficult situations.",
-    "service5Description32": "Grief counseling: Assistance in processing loss and accepting a new phase of life."
-  },
-
-  "babyCounselingView": {
-    "babyCounseling": "Baby Counseling",
-    "servicesTitle": "Baby Counseling",
-    "servicesDescription": "In infant counseling, my goal is to help parents understand and support their child's optimal development while offering solutions to everyday challenges related to their baby. I focus on the following areas:",
-    "service1Title": "The infant's optimal development and growt",
-    "service1Description1": "Emotional development",
-    "service1Description11": "Assistance in understanding the bonding process and establishing a secure parent-child relationship.",
-    "service1Description12": "Recommendation of games and activities that support the development of emotional intelligence.",
-    "service1Description2": "Motor development",
-    "service1Description21": "Guidance on age-appropriate motor development exercises for infants (tummy time, crawling, creeping).",
-    "service1Description22": "Advice on creating an appropriate environment that supports movement and the development of motor skills.",
-    "service1Description3": "Sensory development",
-    "service1Description31": "Suggestions for sensory development, such as using colorful objects, soft music, and touch-based games.",
-    "service2Title": "Establishing the infant's routine",
-    "service2Description1": "Understanding and establishing a daily routine",
-    "service2Description11": "Repetitive activities provide a sense of security for infants. I help parents create a schedule that respects the baby's natural rhythm.",
-    "service2Description2": "Eating habits",
-    "service2Description21": "Understanding the timing and frequency of feedings based on the baby's age and needs (breastfeeding and formula feeding).",
-    "service2Description22": "Advice on starting complementary feeding.",
-    "service2Description3": "Playtime",
-    "service2Description31": "Activities that stimulate the infant's cognitive and physical development.",
-    "service2Description32": "Establishing the proper balance between active periods and rest times.",
-    "service3Title": "Sleep therapy and habits",
-    "service3Description1": "Establishing healthy sleep habits",
-    "service3Description11": "Assisting parents in establishing a bedtime routine, such as bathing, bedtime stories, and creating a calm environment.",
-    "service3Description12": "Suggestions to support the infant's circadian rhythm (sunlight, daytime activity).",
-    "service3Description2": "Managing nighttime awakenings",
-    "service3Description21": "Tips for soothing the baby and putting them back to sleep with minimal stimulation.",
-    "service3Description22": "Advice for parents on when to reduce nighttime feedings.",
-    "service3Description3": "Solving sleep problems",
-    "service3Description31": "Counseling for common issues such as difficulty falling asleep, nighttime crying, and daytime sleep challenges.",
-    "service4Title": "Parental support and practical advice",
-    "service4Description1": "Emotional preparation for parents",
-    "service4Description11": "Managing parental stress and boosting confidence in infant care.",
-    "service4Description12": "Psychological support to strengthen the parent-child relationship.",
-    "service4Description2": "Practical guidance",
-    "service4Description21": "Diapering, bathing, and dressing advice to make daily tasks easier.",
-    "service4Description22": "Suggestions for creating a safe environment for the baby at home and on the go.",
-    "whyImportantTitle": "Why is infant counseling important?",
-    "whyImportantDescription": "The first year of an infant's life is fundamental for their physical, emotional, and social development. My role is to support parents during this challenging yet wonderful period and assist them in making the best decisions."
-  },
-
-  "sectionNewsEvents": {
-    "newsEvents": "News, events",
-    "newsEventsText": "News, events page"
-  },
-
-  "sectionContacts": {
-    "contacts": "Contacts",
-    "contactsTitle": "Contacts",
-    "contactsDescription": "If you feel you need help with any of the above-mentioned topics, please contact me with confidence! I am available for individual and family consultations.",
-    "contactsText": "My contact details:"
-  }
+  "privacy": "Privacy notice",
+  "firstCall": "I offer a free 15-minute call before your first session."
 }
