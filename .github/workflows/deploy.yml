@@ -34,9 +34,14 @@ jobs:
         run: |
           test "$(tr -d '\r' < CNAME)" = "teopath.com"
           cp CNAME teo-path/dist/CNAME
+          git branch before-pages origin/gh-pages
 
       - name: Deploy to GitHub Pages
         uses: peaceiris/actions-gh-pages@v3
         with:
           github_token: ${{ secrets.GITHUB_TOKEN }}
           publish_dir: ./teo-path/dist
+
+      - name: Verify live pages and notify IndexNow
+        timeout-minutes: 12
+        run: node .github/indexnow.mjs
