@@ -2,7 +2,7 @@
   "name": "Erika Toth",
   "title": "Online counselling for couples, families and individuals",
   "intro": "Do you keep having the same argument? Has a change at home been hard on you? You can talk to me on your own, with your partner or as a family.",
-  "offer": "Based in London, I work exclusively online with children, teenagers and adults in English, Hungarian and Romanian.",
+  "offer": "I work mainly online, with in-person sessions available in London by prior arrangement. I see children, teenagers and adults in English, Hungarian and Romanian.",
   "whatsapp": "Message me on WhatsApp",
   "contact": "Contact me",
   "aboutTitle": "About me",
@@ -80,10 +80,10 @@
   ],
   "why": "Why work with me?",
   "reasons": [
+    "Experience with babies and their parents: drawing on my experience in infant care and at a mother and baby home, I help parents understand their baby’s cues and adjust to new family roles.",
     "Experience across different settings: I have worked with children, teenagers, adults and families.",
     "A whole-family perspective: I consider individual difficulties alongside relationships and recurring patterns.",
     "An adaptable approach: I draw on different methods to meet the needs of each person, couple or family.",
-    "Experience with infants and parents: I understand the family changes that can follow the arrival of a baby.",
     "A safe and compassionate space: we work without judgement or blame.",
     "Three languages: consultations are available in Hungarian, Romanian and English."
   ],
@@ -107,12 +107,12 @@
         "answer": "Each session lasts 50 minutes. The 15-minute introductory call takes place separately before the first session."
       },
       {
-        "question": "How do we meet online?",
-        "answer": "I currently offer online sessions only. WhatsApp is the easiest way to connect, but we can also use Zoom, Messenger or Google Meet if you prefer."
+        "question": "How can we meet?",
+        "answer": "WhatsApp is the easiest way to connect, but we can also use Zoom, Messenger or Google Meet if you prefer. If you prefer to meet in person in London, we can arrange this in advance."
       },
       {
         "question": "How much does a session cost?",
-        "answer": "Fees vary by country. Couples and family sessions cost the same. Please message me on WhatsApp to ask about the fee that applies to you."
+        "answer": "Fees vary by country. Couples and family sessions cost the same. Individual sessions have a different fee. Please message me on WhatsApp for the exact fees."
       },
       {
         "question": "Which countries and languages do you cover?",
