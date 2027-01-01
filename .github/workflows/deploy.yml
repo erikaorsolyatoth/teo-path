@@ -30,9 +30,13 @@ jobs:
           cd teo-path
           npm run build
 
+      - name: Verify and copy Pages domain
+        run: |
+          test "$(tr -d '\r' < CNAME)" = "teopath.com"
+          cp CNAME teo-path/dist/CNAME
+
       - name: Deploy to GitHub Pages
         uses: peaceiris/actions-gh-pages@v3
         with:
           github_token: ${{ secrets.GITHUB_TOKEN }}
           publish_dir: ./teo-path/dist
-          cname: www.teopath.com
