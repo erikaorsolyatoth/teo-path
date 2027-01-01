@@ -2,7 +2,7 @@
   "name": "Tóth Erika",
   "title": "Online tanácsadás pároknak, családoknak és egyéneknek",
   "intro": "Újra és újra ugyanazon vitáztok? Vagy egy változás a családban téged is megvisel? Egyedül, a pároddal vagy családként is fordulhatsz hozzám.",
-  "offer": "Londonból, kizárólag online dolgozom. Gyermekeket, serdülőket és felnőtteket fogadok magyarul, románul és angolul.",
+  "offer": "Elsősorban online dolgozom, de előzetes egyeztetéssel Londonban személyesen is találkozhatunk. Gyermekeket, serdülőket és felnőtteket fogadok magyarul, románul és angolul.",
   "whatsapp": "Írok WhatsAppon",
   "contact": "Kapcsolatfelvétel",
   "aboutTitle": "Rólam",
@@ -80,10 +80,10 @@
   ],
   "why": "Miért érdemes velem dolgozni?",
   "reasons": [
+    "Csecsemőkkel és szüleikkel is dolgoztam: a csecsemőgondozásban és egy anyaotthonban szerzett tapasztalatomra támaszkodva segítek a szülőknek megérteni kisbabájuk jelzéseit és alkalmazkodni az új családi szerepekhez.",
     "Többféle élethelyzetben szereztem tapasztalatot: gyermekekkel, serdülőkkel, felnőttekkel és családokkal dolgoztam.",
     "A család egészét veszem figyelembe: nemcsak az egyéni nehézségekre, hanem a kapcsolatokra és a visszatérő mintákra is figyelek.",
     "Több módszerből merítek: a munkát az adott ember, pár vagy család szükségleteihez igazítom.",
-    "Csecsemőkkel és szülőkkel is van tapasztalatom: ismerem a kisbaba érkezésével járó családi változásokat.",
     "Fontos számomra a biztonságos, elfogadó légkör: ítélkezés és hibáztatás nélkül dolgozunk.",
     "Három nyelven tudok konzultálni: magyarul, románul és angolul."
   ],
@@ -107,12 +107,12 @@
         "answer": "Egy alkalom 50 percig tart. A 15 perces ismerkedő beszélgetés ettől külön, az első alkalom előtt zajlik."
       },
       {
-        "question": "Hogyan zajlik az online találkozó?",
-        "answer": "Jelenleg kizárólag online dolgozom. A legegyszerűbb WhatsAppon kapcsolódnunk, de ha neked kényelmesebb, a Zoom, a Messenger vagy a Google Meet is szóba jöhet."
+        "question": "Hogyan találkozhatunk?",
+        "answer": "A legegyszerűbb WhatsAppon kapcsolódnunk, de ha neked kényelmesebb, a Zoom, a Messenger vagy a Google Meet is szóba jöhet. Londonban igény szerint, előzetes egyeztetéssel személyesen is találkozhatunk."
       },
       {
         "question": "Mennyibe kerül egy konzultáció?",
-        "answer": "A díjak országonként eltérnek. A párkonzultáció és a családi konzultáció díja azonos. Írj WhatsAppon, és megadom a rád vonatkozó pontos díjat."
+        "answer": "A díjak országonként eltérnek. Az egyéni konzultáció díja más, mint a pár- és családi konzultációké. A páros és a családi alkalmak díja azonos. Írj WhatsAppon a pontos díjakért."
       },
       {
         "question": "Honnan és milyen nyelven jelentkezhetek?",

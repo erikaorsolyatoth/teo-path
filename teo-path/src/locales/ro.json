@@ -2,7 +2,7 @@
   "name": "Erika Toth",
   "title": "Consiliere online individuală, de cuplu și de familie",
   "intro": "Ajungeți mereu la aceeași ceartă? Vă este greu să vă adaptați la o schimbare în familie? Putem discuta individual, în cuplu sau împreună cu familia.",
-  "offer": "Lucrez din Londra, exclusiv online, cu copii, adolescenți și adulți, în română, maghiară și engleză.",
+  "offer": "Lucrez în principal online. La cerere, putem stabili din timp și o întâlnire în persoană la Londra. Lucrez cu copii, adolescenți și adulți în română, maghiară și engleză.",
   "whatsapp": "Scrieți-mi pe WhatsApp",
   "contact": "Contact",
   "aboutTitle": "Despre mine",
@@ -80,10 +80,10 @@
   ],
   "why": "De ce să lucrați cu mine?",
   "reasons": [
+    "Am lucrat cu bebeluși și părinți: experiența în îngrijirea sugarilor și într-un centru pentru mame și bebeluși mă ajută să sprijin părinții în înțelegerea semnalelor bebelușului și în adaptarea la noile roluri în familie.",
     "Am experiență în contexte diverse: am lucrat cu copii, adolescenți, adulți și familii.",
     "Privesc familia ca întreg: acord atenție atât dificultăților individuale, cât și relațiilor și tiparelor care se repetă.",
     "Folosesc mai multe abordări: adaptez procesul la nevoile persoanei, cuplului sau familiei.",
-    "Am experiență cu sugari și părinți: înțeleg schimbările familiale care pot apărea după venirea unui bebeluș.",
     "Pun accent pe un cadru sigur și empatic: lucrăm fără judecată și fără învinovățire.",
     "Pot oferi ședințe în trei limbi: maghiară, română și engleză."
   ],
@@ -107,12 +107,12 @@
         "answer": "O ședință durează 50 de minute. Discuția de 15 minute are loc separat, înainte de prima ședință."
       },
       {
-        "question": "Cum se desfășoară întâlnirile online?",
-        "answer": "În prezent lucrez exclusiv online. Cel mai simplu este să ne conectăm pe WhatsApp, dar putem folosi și Zoom, Messenger sau Google Meet, dacă preferați."
+        "question": "Cum ne putem întâlni?",
+        "answer": "Cel mai simplu este să ne conectăm pe WhatsApp, dar putem folosi și Zoom, Messenger sau Google Meet, dacă preferați. Dacă preferați o întâlnire în persoană la Londra, o putem stabili în prealabil."
       },
       {
         "question": "Cât costă o ședință?",
-        "answer": "Tarifele diferă în funcție de țară. Ședințele de cuplu și cele de familie au același tarif. Scrieți-mi pe WhatsApp pentru a afla tariful aplicabil în cazul dumneavoastră."
+        "answer": "Tarifele diferă în funcție de țară. Ședințele de cuplu și cele de familie au același tarif. Ședințele individuale au un tarif diferit. Pentru tarifele exacte, scrieți-mi pe WhatsApp."
       },
       {
         "question": "Din ce țări pot participa și în ce limbi?",
